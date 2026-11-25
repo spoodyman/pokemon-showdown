@@ -20,6 +20,7 @@ import { crashlogger, ProcessManager, Streams } from '../lib';
 import { IPTools } from './ip-tools';
 import { type ChannelID, extractChannelMessages } from '../sim/battle';
 import { StaticServer } from '../lib/static-server';
+import { trainerPortal } from './trainer-portal';
 
 type StreamWorker = ProcessManager.StreamWorker;
 
@@ -284,7 +285,7 @@ export class ServerStream extends Streams.ObjectReadWriteStream<string> {
 		// Static HTTP server
 
 		// This handles the custom CSS and custom avatar features, and also
-		// redirects yourserver:8001 to yourserver-8001.psim.us
+		// serves the trainer welcome screen and local administrator portal.
 
 		// It's optional if you don't need these features.
 
@@ -340,8 +341,18 @@ export class ServerStream extends Streams.ObjectReadWriteStream<string> {
 			const roomidRegex = /^\/(?:[A-Za-z0-9][A-Za-z0-9-]*)\/?$/;
 			const cssServer = new StaticServer('./config');
 			const avatarServer = new StaticServer('./config/avatars');
-			const staticServer = new StaticServer('./server/static');
+			// The entry page used to redirect to psim.us. Do not retain that page,
+			// or unversioned portal assets, across server updates.
+			const staticServer = new StaticServer('./server/static', { cacheTime: null, headers: {
+				'cache-control': 'no-store',
+				'Content-Security-Policy': "default-src 'self'; base-uri 'none'; frame-ancestors 'none'; object-src 'none'; style-src 'self' 'unsafe-inline'; form-action 'self'",
+				'X-Content-Type-Options': 'nosniff',
+				'Referrer-Policy': 'same-origin',
+			} });
 			const staticRequestHandler = (req: http.IncomingMessage, res: http.ServerResponse) => {
+				const secure = !!(req.socket as import('tls').TLSSocket).encrypted ||
+					(this.isTrustedProxyIp(req.socket.remoteAddress || '') && req.headers['x-forwarded-proto'] === 'https');
+				if (trainerPortal.handle(req, res, secure)) return;
 				// console.log(`static rq: ${req.socket.remoteAddress}:${req.socket.remotePort} -> ${req.socket.localAddress}:${req.socket.localPort} - ${req.method} ${req.url} ${req.httpVersion} - ${req.rawHeaders.join('|')}`);
 				req.resume();
 				req.addListener('end', () => {
@@ -356,7 +367,7 @@ export class ServerStream extends Streams.ObjectReadWriteStream<string> {
 						} else if (req.url.startsWith('/avatars/')) {
 							req.url = req.url.slice(8);
 							server = avatarServer;
-						} else if (roomidRegex.test(req.url)) {
+						} else if (roomidRegex.test(req.url.split('?')[0])) {
 							req.url = '/';
 						}
 					}

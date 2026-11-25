@@ -2,6 +2,9 @@
 
 This directory contains translated strings for Pokémon Showdown. Each language has its own language-code directory; the `en-template/` directory contains all the strings that can possibly be translated.
 
+The browser trainer and admin portals are English-only and use text in
+`server/static/portal/portal.js`. These chat catalogs do not control their language.
+
 Each directory can contain multiple `.ts` files containing translations.
 
 Translatable strings are marked in code with `` TL`text` `` or `` TL("text", "context") ``.

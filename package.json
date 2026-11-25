@@ -32,6 +32,7 @@
     "node": ">=22.18.0"
   },
   "scripts": {
+    "trainer-admin": "node build && node tools/trainer-admin.js",
     "start": "node pokemon-showdown start",
     "build": "node build",
     "build-npm": "node build && npx tsc --ignoreConfig sim/global-types.ts sim/index.ts --declaration --emitDeclarationOnly --declarationDir dist/ --target es2020 --strict --module commonjs --moduleResolution bundler --types node --lib es2020",
