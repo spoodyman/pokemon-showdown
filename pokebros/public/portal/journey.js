@@ -123,7 +123,10 @@
     unlockAudio() {
       this.sounds.unlock();
       const battle = this.data?.battle;
-      if (battle) this.sounds.prepare([...battle.party, battle.opponent]);
+      if (battle) {
+        this.sounds.prepare([...battle.party, battle.opponent]);
+        this.sounds.prepareMoves(battle.moves);
+      }
     }
     rewardChime() { this.sounds.chime(); }
     checkpoint(phase, value) {
@@ -156,6 +159,7 @@
           !Object.keys(this.sprites).length && fetch('/portal/assets/pokemon-idle.json').then(r => r.json()).then(value => { this.sprites = value; }).catch(() => {}),
           !Object.keys(this.backs).length && fetch('/portal/assets/pokemon-back.json').then(r => r.json()).then(value => { this.backs = value; }).catch(() => {}),
           !Object.keys(this.sounds.manifest).length && fetch('/portal/assets/pokemon-cries.json').then(r => r.json()).then(value => { this.sounds.manifest = value; }).catch(() => {}),
+          !this.sounds.diamond && fetch('/portal/assets/battle/diamond/moves.json').then(r => r.ok ? r.json() : null).then(value => { this.sounds.diamond = value; }).catch(() => {}),
         ]);
         if (this.disposed || generation !== this.updateGeneration) return;
         const changed = JSON.stringify(this.data) !== JSON.stringify(data) || this.offline;
@@ -226,6 +230,7 @@
       this.render();
       const scene = this.scene = new TrainerBattleScene(this, { initial, teams, events: (opening || nextTurn) ? playback?.events || [] : [] }, opening);
       this.sounds.prepare([...battle.party, battle.opponent, ...scene.playback.events.map(event => event.pokemon)]);
+      this.sounds.prepareMoves([...battle.moves || [], ...scene.playback.events.filter(event => event.kind === 'move').map(event => event.move)]);
       try { await scene.play(); }
       catch { this.message = 'The battle is saved. Refresh to continue the scene.'; }
       finally {

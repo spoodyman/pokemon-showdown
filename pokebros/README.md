@@ -393,7 +393,7 @@ but cannot grant the server's reward a second time.
 **Sound on / Sound off** toggles the selected battle theme and Diamond/Pearl victory theme, Pokémon cries, effects and
 reward chime together. The device remembers your choice.
 Non-music sounds (cries, effects, medicine cues and reward chimes) share a 3×
-gain boost; the music volume stays unchanged.
+gain boost with a peak limiter for overlapping effects; the music volume stays unchanged.
 If autoplay is blocked, press **Continue**, choose a battle action, or enable
 **Sound off** to activate audio. Music
 pauses when you leave the battle, hide the app, go offline or close its result.
@@ -409,17 +409,28 @@ the species/form and follow the ordered animation playback, including reduced
 motion. Muting, leaving or hiding the app cancels current cries; returning does
 not replay a finished turn. Missing audio cannot block the battle.
 All 530 supported species/forms map to 494 locally packaged Showdown cries.
-Showdown's current client/library does not provide separate Poké Ball throw,
-move or item-use sound effects. Original synthesized effects accompany throws,
-ball openings, moves and impacts. Move effects vary by category/type, with scratch
-and growl families having distinct effects; these are not original game recordings
-or a full per-move soundtrack. Resisted hits use a muted thud, normal hits a sharp
+Moves now use original Diamond sound sequences rendered from the game's SDAT,
+with a local mapping for all 467 Gen 4 moves (including all 448 currently learnable
+moves). The 259 shared MP3 clips total about 3 MB. Multi-part and charge/release
+moves select their corresponding cues. Growl and other voice moves use the
+attacking species' existing local cry; DS-specific cry modulation is not emulated.
+Mirror Move and Nature Power remain silent until the simulator emits the called
+move. Explicit script delays/repeats are retained, with short adapted waits at
+native animation barriers. This is original sound data with browser-adapted
+sequencing, not a recording or exact reproduction of complete DS animations.
+The existing Showdown-style move visuals remain: the original DS particle engine,
+sprite tasks, camera effects and complete animation timing have not been ported.
+Missing/unavailable move audio uses the previous category/type effect. Move audio
+preloads for the current turn, respects Sound off, and cancels with the scene.
+Throws, ball openings, impacts, stat changes, medicine and reward cues remain
+original Pokébros synthesized effects.
+Resisted hits use a muted thud, normal hits a sharp
 impact, and super-effective hits a heavier layered impact. These follow the
 simulator's result for each hit. Misses, immunity, recoil and residual damage
 do not play a type-effectiveness impact. Each supported medicine
 has its own cue, played only after confirmed use: Potion during battle, and all
 medicines in party/box care panels. Failed uses stay silent. The battle Sound
-setting also mutes these care cues. Effects require no downloads and stop when
+setting also mutes these care cues. Move audio loads locally on demand and is cached for later use. Effects stop when
 their scene closes, the app is hidden, or sound is muted.
 The music is served locally, with byte-range support for mobile browsers; it is
 not downloaded as part of offline installation. Cries are cached when encountered,

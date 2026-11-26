@@ -324,7 +324,7 @@
       this.announce(event.kind === 'damage' ? `${event.pokemon.name} took damage!` : event.text, event);
       if (event.kind === 'move') await Promise.all([
         this.move(event),
-        event.still ? Promise.resolve() : this.journey.sounds.move(event.move, this.abort.signal),
+        this.journey.sounds.move(event.move, this.abort.signal, { pokemon: this.shown[event.side], side: event.side, charge: event.still }),
       ]);
       else if (event.kind === 'switch') await this.summon(event.side, event.pokemon);
       else if (event.kind === 'damage' || event.kind === 'heal') {

@@ -22,13 +22,30 @@ Cries play on summon and faint, as in PokemonSprite.animSummon/animFaint:
 https://github.com/smogon/pokemon-showdown-client/blob/master/play.pokemonshowdown.com/src/battle-animations.ts
 Showdown does not supply separate throw, move or item-use effects in its current
 audio library/animation code. Pokebros synthesizes its own short effects for
-throws, openings, moves by category/type, resisted/normal/super-effective impacts,
+throws, openings, fallback moves by category/type, resisted/normal/super-effective impacts,
 ascending/descending stat changes, medicines and level rewards.
 These oscillator/filtered-noise cues in battle-audio.js are original Pokebros
 effects, not Showdown assets or recordings of the original games.
 The local audio controller is original Pokebros code; original game audio
 remains the property of Nintendo, Game Freak and The Pokemon Company.
 Regenerate cries: node tools/export-pokebros-cries.mjs
+
+Diamond move sounds: battle/diamond/ (259 shared MP3 clips, moves.json).
+All 467 Gen 4 moves are mapped, including all 448 learnable moves in Pokebros.
+Rendered from Diamond's sound_data.sdat with its original sequence, instrument
+and wave data, using Nitro Studio 2 Deluxe v0.2.2.2 and FFmpeg 4.2.2.
+https://github.com/pret/pokediamond/tree/b623abef1b4dfe204ca50aab42447ac00c134290/files/data/sound
+https://github.com/pret/pokediamond/tree/b623abef1b4dfe204ca50aab42447ac00c134290/files/wazaeffect/we
+https://github.com/Lonk12/NitroStudio2Deluxe/releases/tag/v0.2.2.2
+Source SDAT SHA-256:
+c3f5535dfae0bde260b39accef3a72149d735d62aa4b68ec34ed4ba3516672c8
+The original move scripts select the cues, repeats and charge/release variants.
+Native animation waits are adapted to browser presentation beats. Voice moves
+use existing species cries without the DS's special modulation. Mirror Move and
+Nature Power rely on their called move. These are rendered original sound data,
+not exact recordings of whole animations. Full DS animations are not ported;
+the existing Showdown-style visuals below remain in use.
+Regeneration and detailed limitations: pokebros/tools/diamond-audio/README.md.
 
 Battlefield: Pokemon Showdown's Generation 4 battlefield.
 https://play.pokemonshowdown.com/fx/bg-gen4.png
