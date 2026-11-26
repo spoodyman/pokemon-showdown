@@ -1,5 +1,5 @@
 'use strict';
-const CACHE = 'pokebros-static-v59';
+const CACHE = 'pokebros-static-v60';
 const SPRITES = 'pokebros-idle-v1';
 const MOVE_AUDIO = 'pokebros-diamond-audio-v1';
 const STATIC = [

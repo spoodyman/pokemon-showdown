@@ -196,14 +196,19 @@
     }
     async summon(side, pokemon, initial = false) {
       const figure = this.figure(side), before = this.shown[side];
-      if (!initial && before?.hp > 0) {
+      const recalling = !initial && before?.hp > 0;
+      if (recalling) {
         this.announce(`Come back, ${before.name}!`);
         await this.animate(figure, [{ transform: 'scale(1)', opacity: 1 }, { transform: 'scale(.08)', opacity: 0, filter: 'brightness(3)' }], 250);
+      }
+      // Animation styles revert when recall finishes. Hide the sprite before
+      // waiting for its dialogue, and keep it hidden until the next ball opens.
+      figure.style.visibility = 'hidden';
+      this.arena.querySelector(`.battle-health.${side}`).style.visibility = 'hidden';
+      if (recalling) {
         this.updateTeam(side, { ...before, active: false });
         await this.holdText();
       }
-      figure.style.visibility = 'hidden';
-      this.arena.querySelector(`.battle-health.${side}`).style.visibility = 'hidden';
       figure.innerHTML = this.journey.art(pokemon, side === 'player'); this.journey.bindImages();
       this.announce(side === 'enemy' ? `${this.journey.data.battle.rivalName} sent out ${pokemon.name}!` : `Go, ${pokemon.name}!`);
       const trainer = this.arena.querySelector(`.battle-trainer.${side}`);
