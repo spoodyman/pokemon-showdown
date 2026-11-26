@@ -1,0 +1,19 @@
+{
+  "pdf": "C:\\Users\\Luckmager\\Documents\\Source\\pokemon-showdown\\output\\broweekend-2027\\Broweekend-2027-uitnodiging.pdf",
+  "pages": 2,
+  "bytes": 1154105,
+  "layout": [
+    {
+      "height": 1122.515625,
+      "width": 793.6875,
+      "contentBottom": 982.21875,
+      "footerTop": 1065.453125
+    },
+    {
+      "height": 1122.515625,
+      "width": 793.6875,
+      "contentBottom": 1039.546875,
+      "footerTop": 1065.453125
+    }
+  ]
+}
