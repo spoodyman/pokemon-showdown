@@ -1,0 +1,17 @@
+{
+  "name": "pokebros",
+  "version": "0.1.0",
+  "private": true,
+  "description": "The standalone Pokébros application, featuring Pokémon Generations 1–4.",
+  "type": "module",
+  "engines": { "node": ">=22.18.0" },
+  "scripts": {
+    "start": "node tools/start.mjs",
+    "start:https": "node tools/https.mjs",
+    "setup:https": "node tools/install-cloudflared.mjs",
+    "admin": "node tools/admin.mjs",
+    "trainer-admin": "node tools/admin.mjs",
+    "import-accounts": "node tools/import-accounts.mjs",
+    "test": "node --test test/*.test.*"
+  }
+}

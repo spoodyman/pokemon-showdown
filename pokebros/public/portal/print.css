@@ -1,0 +1,11 @@
+@page { size: auto; margin: 10mm; }
+* { box-sizing: border-box; }
+body { margin: 0; background: white; color: black; font: 12px/1.4 Arial, sans-serif; }
+#cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4mm; }
+.mystery-card { border: 1px dashed #777; padding: 5mm 3mm; text-align: center; height: 80mm; break-inside: avoid; page-break-inside: avoid; }
+.mystery-brand { margin: 0; font-weight: 800; letter-spacing: .2em; font-size: 12px; }
+.mystery-card h2 { font-size: 15px; margin: 2mm 0 0; }
+.mystery-qr { display: block; width: 49mm; height: 49mm; margin: 0 auto; }
+.mystery-card p:not(.mystery-brand) { margin: 0 0 1mm; font-size: 10px; }
+.mystery-card small { font-size: 9px; }
+@media print { body { print-color-adjust: exact; -webkit-print-color-adjust: exact; } }

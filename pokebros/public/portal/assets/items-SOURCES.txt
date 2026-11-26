@@ -1,0 +1,18 @@
+Generation 1-4 item graphics, bundled locally for offline use.
+
+75 sprites use the original Diamond graphics and palettes from pret/pokediamond:
+https://github.com/pret/pokediamond/tree/b623abef1b4dfe204ca50aab42447ac00c134290/files/itemtool/itemdata/item_icon
+The item-index graphics/palette mapping is in arm9/src/itemtool.c at the same commit.
+This includes Potion, Super Potion, Hyper Potion, Max Potion, all status medicines,
+Poke Ball, Great Ball and Ultra Ball. Shared graphics use their original item palette;
+only palette index zero is made transparent. No scaling or redrawing is baked in.
+
+The remaining 148 classic pixel sprites are from PokeAPI's item sprite library:
+https://github.com/PokeAPI/sprites/tree/master/sprites/items
+Downloaded 2026-11-26. These include graphics not extracted as PNG by the Diamond
+project, plus later Gen 4 additions such as Griseous Orb and the HGSS Apricorn Balls.
+Individual source filenames are reproduced by tools/export-pokebros-items.mjs.
+
+Credits: Nintendo, Game Freak, Creatures and The Pokemon Company; pret contributors
+and PokeAPI sprite contributors for the extracted graphics. Pokemon graphics retain
+their respective owners' rights. No images are fetched from these services at runtime.

@@ -1,0 +1,31 @@
+.evolution-dialog{position:fixed;inset:0;box-sizing:border-box;width:100%;max-width:none;height:100dvh;max-height:none;margin:0;padding:0;border:0;border-radius:0;color:var(--text);background:radial-gradient(ellipse at 50% 45%,#21414c 0%,#111d2b 45%,#0b101a 85%);overflow:hidden;z-index:100}
+.evolution-dialog::backdrop{background:#080c14}
+.evolution-scene{height:100%;overflow:hidden;display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;gap:16px;padding:28px max(24px,env(safe-area-inset-right)) max(28px,env(safe-area-inset-bottom));box-sizing:border-box;isolation:isolate}
+.evolution-top{display:flex;align-items:center;justify-content:space-between;gap:16px;color:var(--muted);font-size:.75rem}
+.evolution-heading{text-align:center;padding-top:20px}.evolution-heading h2{font:700 clamp(2rem,5vw,4.5rem)/1.1 var(--heading);margin:12px 0 0;color:var(--gold)}
+.evolution-stage{position:relative;display:grid;place-items:center;min-height:0;isolation:isolate}
+.evolution-orbit{position:absolute;width:min(62vh,70vw,510px);aspect-ratio:1;border:1px solid #7bddd133;border-radius:50%;box-shadow:0 0 80px #7bddd118,inset 0 0 80px #7bddd110}
+.evolution-orbit:before,.evolution-orbit:after{content:'';position:absolute;inset:24px;border:1px dashed #f2bd5840;border-radius:50%;animation:spin 25s linear infinite}.evolution-orbit:after{inset:45px;animation-direction:reverse}
+.evolution-rays{position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 50%,transparent 0deg 12deg,#7bddd108 12deg 14deg,transparent 14deg 30deg);mask-image:radial-gradient(circle,#000,transparent 65%);animation:spin 40s linear infinite}
+.evolution-art{position:absolute;display:grid;place-items:center;width:220px;height:220px;transform:scale(1.5);image-rendering:pixelated;transition:filter 1.2s ease,opacity .3s ease;filter:drop-shadow(0 10px 30px #0008)}
+.evolution-art>.party-idle{width:160px;height:160px;display:grid;place-items:center;position:relative}.evolution-art .pokemon-idle-image{max-width:160px;max-height:160px;width:auto;height:auto;transform:scale(1.7);position:relative;object-fit:contain;grid-area:1/1}.evolution-art .partner-sprite{grid-area:1/1}.evolution-art .dex-sprite{transform:scale(4)}
+.evolution-after{opacity:0}
+[data-phase=start] .evolution-before{animation:evolution-whiten 1.6s forwards}
+[data-phase=transform] .evolution-art{filter:brightness(0) invert(1) drop-shadow(0 0 12px #fff8)}
+[data-phase=transform] .evolution-before{animation:evolution-swap-before .8s steps(1,end) infinite}
+[data-phase=transform] .evolution-after{animation:evolution-swap-after .8s steps(1,end) infinite}
+.evolution-burst{position:absolute;inset:-40vh -20vw;pointer-events:none;opacity:0;background:radial-gradient(circle,#fff 0%,#e7fffc 20%,#d7f7fa 45%,transparent 75%);z-index:5}
+[data-phase=burst] .evolution-before,[data-phase=complete] .evolution-before{opacity:0}
+[data-phase=burst] .evolution-after,[data-phase=complete] .evolution-after{opacity:1}
+[data-phase=burst] .evolution-burst{animation:evolution-burst 1.3s ease-out both}
+[data-phase=complete] .evolution-after{animation:evolution-arrive .6s ease-out both}
+.evolution-ending{min-height:120px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;z-index:6}.evolution-ending p{margin:0;font:600 clamp(1.125rem,3vw,1.75rem)/1.4 var(--heading)}.evolution-ending .button{min-width:180px;min-height:48px}.evolution-ending [hidden]{display:none}
+.evolution-paused *{animation-play-state:paused!important}
+@keyframes evolution-whiten{0%,35%{filter:brightness(1)}100%{filter:brightness(0) invert(1) drop-shadow(0 0 16px #fff8)}}
+@keyframes evolution-swap-before{0%,100%{opacity:1;transform:scale(1.5)}50%{opacity:0;transform:scale(.9)}}
+@keyframes evolution-swap-after{0%,100%{opacity:0;transform:scale(.9)}50%{opacity:1;transform:scale(1.5)}}
+@keyframes evolution-burst{0%{opacity:0;transform:scale(.1)}18%,35%{opacity:1;transform:scale(1)}100%{opacity:0;transform:scale(1.3)}}
+@keyframes evolution-arrive{from{transform:scale(1.25);filter:brightness(1.6)}to{transform:scale(1.5);filter:brightness(1)}}
+@media(max-width:699px){.evolution-scene{padding:16px 18px max(24px,env(safe-area-inset-bottom));gap:14px}.evolution-top>span{max-width:150px;line-height:1.4}.evolution-heading{padding-top:22px}.evolution-heading .chapter-kicker{font-size:.625rem}.evolution-art{width:180px;height:180px}.evolution-art .pokemon-idle-image{transform:scale(1.25);max-width:130px;max-height:130px}.evolution-art .dex-sprite{transform:scale(3)}.evolution-ending{min-height:130px}}
+@media(max-height:600px){.evolution-heading{padding-top:0}.evolution-scene{gap:8px;padding-top:12px;padding-bottom:16px}.evolution-heading h2{font-size:2rem}.evolution-ending{min-height:96px;gap:12px}.evolution-art .pokemon-idle-image{max-height:100px;max-width:100px}.evolution-orbit{width:220px}}
+@media(prefers-reduced-motion:reduce){.evolution-dialog *{animation:none!important;transition:none!important}.evolution-burst{display:none}.evolution-art{filter:none!important}}

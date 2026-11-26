@@ -1,0 +1,2243 @@
+[
+  {
+    "from": "bulbasaur",
+    "to": "ivysaur",
+    "type": "level",
+    "level": 16,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "ivysaur",
+    "to": "venusaur",
+    "type": "level",
+    "level": 32,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "charmander",
+    "to": "charmeleon",
+    "type": "level",
+    "level": 16,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "charmeleon",
+    "to": "charizard",
+    "type": "level",
+    "level": 36,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "squirtle",
+    "to": "wartortle",
+    "type": "level",
+    "level": 16,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "wartortle",
+    "to": "blastoise",
+    "type": "level",
+    "level": 36,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "caterpie",
+    "to": "metapod",
+    "type": "level",
+    "level": 7,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "metapod",
+    "to": "butterfree",
+    "type": "level",
+    "level": 10,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "weedle",
+    "to": "kakuna",
+    "type": "level",
+    "level": 7,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "kakuna",
+    "to": "beedrill",
+    "type": "level",
+    "level": 10,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "pidgey",
+    "to": "pidgeotto",
+    "type": "level",
+    "level": 18,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "pidgeotto",
+    "to": "pidgeot",
+    "type": "level",
+    "level": 36,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "rattata",
+    "to": "raticate",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "spearow",
+    "to": "fearow",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "ekans",
+    "to": "arbok",
+    "type": "level",
+    "level": 22,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "pichu",
+    "to": "pikachu",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "pikachu",
+    "to": "raichu",
+    "type": "useItem",
+    "level": null,
+    "item": "thunderstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "sandshrew",
+    "to": "sandslash",
+    "type": "level",
+    "level": 22,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "nidoranf",
+    "to": "nidorina",
+    "type": "level",
+    "level": 16,
+    "item": null,
+    "condition": "",
+    "gender": "F"
+  },
+  {
+    "from": "nidorina",
+    "to": "nidoqueen",
+    "type": "useItem",
+    "level": null,
+    "item": "moonstone",
+    "condition": "",
+    "gender": "F"
+  },
+  {
+    "from": "nidoranm",
+    "to": "nidorino",
+    "type": "level",
+    "level": 16,
+    "item": null,
+    "condition": "",
+    "gender": "M"
+  },
+  {
+    "from": "nidorino",
+    "to": "nidoking",
+    "type": "useItem",
+    "level": null,
+    "item": "moonstone",
+    "condition": "",
+    "gender": "M"
+  },
+  {
+    "from": "cleffa",
+    "to": "clefairy",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "clefairy",
+    "to": "clefable",
+    "type": "useItem",
+    "level": null,
+    "item": "moonstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "vulpix",
+    "to": "ninetales",
+    "type": "useItem",
+    "level": null,
+    "item": "firestone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "igglybuff",
+    "to": "jigglypuff",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "jigglypuff",
+    "to": "wigglytuff",
+    "type": "useItem",
+    "level": null,
+    "item": "moonstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "zubat",
+    "to": "golbat",
+    "type": "level",
+    "level": 22,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "oddish",
+    "to": "gloom",
+    "type": "level",
+    "level": 21,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "gloom",
+    "to": "vileplume",
+    "type": "useItem",
+    "level": null,
+    "item": "leafstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "paras",
+    "to": "parasect",
+    "type": "level",
+    "level": 24,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "venonat",
+    "to": "venomoth",
+    "type": "level",
+    "level": 31,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "diglett",
+    "to": "dugtrio",
+    "type": "level",
+    "level": 26,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "meowth",
+    "to": "persian",
+    "type": "level",
+    "level": 28,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "psyduck",
+    "to": "golduck",
+    "type": "level",
+    "level": 33,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "mankey",
+    "to": "primeape",
+    "type": "level",
+    "level": 28,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "growlithe",
+    "to": "arcanine",
+    "type": "useItem",
+    "level": null,
+    "item": "firestone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "poliwag",
+    "to": "poliwhirl",
+    "type": "level",
+    "level": 25,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "poliwhirl",
+    "to": "poliwrath",
+    "type": "useItem",
+    "level": null,
+    "item": "waterstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "abra",
+    "to": "kadabra",
+    "type": "level",
+    "level": 16,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "kadabra",
+    "to": "alakazam",
+    "type": "trade",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "machop",
+    "to": "machoke",
+    "type": "level",
+    "level": 28,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "machoke",
+    "to": "machamp",
+    "type": "trade",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "bellsprout",
+    "to": "weepinbell",
+    "type": "level",
+    "level": 21,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "weepinbell",
+    "to": "victreebel",
+    "type": "useItem",
+    "level": null,
+    "item": "leafstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "tentacool",
+    "to": "tentacruel",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "geodude",
+    "to": "graveler",
+    "type": "level",
+    "level": 25,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "graveler",
+    "to": "golem",
+    "type": "trade",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "ponyta",
+    "to": "rapidash",
+    "type": "level",
+    "level": 40,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "slowpoke",
+    "to": "slowbro",
+    "type": "level",
+    "level": 37,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "magnemite",
+    "to": "magneton",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "doduo",
+    "to": "dodrio",
+    "type": "level",
+    "level": 31,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "seel",
+    "to": "dewgong",
+    "type": "level",
+    "level": 34,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "grimer",
+    "to": "muk",
+    "type": "level",
+    "level": 38,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "shellder",
+    "to": "cloyster",
+    "type": "useItem",
+    "level": null,
+    "item": "waterstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "gastly",
+    "to": "haunter",
+    "type": "level",
+    "level": 25,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "haunter",
+    "to": "gengar",
+    "type": "trade",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "drowzee",
+    "to": "hypno",
+    "type": "level",
+    "level": 26,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "krabby",
+    "to": "kingler",
+    "type": "level",
+    "level": 28,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "voltorb",
+    "to": "electrode",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "exeggcute",
+    "to": "exeggutor",
+    "type": "useItem",
+    "level": null,
+    "item": "leafstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "cubone",
+    "to": "marowak",
+    "type": "level",
+    "level": 28,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "tyrogue",
+    "to": "hitmonlee",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "with an Atk stat > its Def stat",
+    "gender": "M"
+  },
+  {
+    "from": "tyrogue",
+    "to": "hitmonchan",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "with an Atk stat < its Def stat",
+    "gender": "M"
+  },
+  {
+    "from": "koffing",
+    "to": "weezing",
+    "type": "level",
+    "level": 35,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "rhyhorn",
+    "to": "rhydon",
+    "type": "level",
+    "level": 42,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "happiny",
+    "to": "chansey",
+    "type": "levelHold",
+    "level": null,
+    "item": "ovalstone",
+    "condition": "during the day",
+    "gender": "F"
+  },
+  {
+    "from": "horsea",
+    "to": "seadra",
+    "type": "level",
+    "level": 32,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "goldeen",
+    "to": "seaking",
+    "type": "level",
+    "level": 33,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "staryu",
+    "to": "starmie",
+    "type": "useItem",
+    "level": null,
+    "item": "waterstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "mimejr",
+    "to": "mrmime",
+    "type": "levelMove",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "smoochum",
+    "to": "jynx",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": "F"
+  },
+  {
+    "from": "elekid",
+    "to": "electabuzz",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "magby",
+    "to": "magmar",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "magikarp",
+    "to": "gyarados",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "eevee",
+    "to": "vaporeon",
+    "type": "useItem",
+    "level": null,
+    "item": "waterstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "eevee",
+    "to": "jolteon",
+    "type": "useItem",
+    "level": null,
+    "item": "thunderstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "eevee",
+    "to": "flareon",
+    "type": "useItem",
+    "level": null,
+    "item": "firestone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "omanyte",
+    "to": "omastar",
+    "type": "level",
+    "level": 40,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "kabuto",
+    "to": "kabutops",
+    "type": "level",
+    "level": 40,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "munchlax",
+    "to": "snorlax",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "dratini",
+    "to": "dragonair",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "dragonair",
+    "to": "dragonite",
+    "type": "level",
+    "level": 55,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "chikorita",
+    "to": "bayleef",
+    "type": "level",
+    "level": 16,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "bayleef",
+    "to": "meganium",
+    "type": "level",
+    "level": 32,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "cyndaquil",
+    "to": "quilava",
+    "type": "level",
+    "level": 14,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "quilava",
+    "to": "typhlosion",
+    "type": "level",
+    "level": 36,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "totodile",
+    "to": "croconaw",
+    "type": "level",
+    "level": 18,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "croconaw",
+    "to": "feraligatr",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "sentret",
+    "to": "furret",
+    "type": "level",
+    "level": 15,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "hoothoot",
+    "to": "noctowl",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "ledyba",
+    "to": "ledian",
+    "type": "level",
+    "level": 18,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "spinarak",
+    "to": "ariados",
+    "type": "level",
+    "level": 22,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "golbat",
+    "to": "crobat",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "chinchou",
+    "to": "lanturn",
+    "type": "level",
+    "level": 27,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "togepi",
+    "to": "togetic",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "natu",
+    "to": "xatu",
+    "type": "level",
+    "level": 25,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "mareep",
+    "to": "flaaffy",
+    "type": "level",
+    "level": 15,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "flaaffy",
+    "to": "ampharos",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "gloom",
+    "to": "bellossom",
+    "type": "useItem",
+    "level": null,
+    "item": "sunstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "azurill",
+    "to": "marill",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "marill",
+    "to": "azumarill",
+    "type": "level",
+    "level": 18,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "bonsly",
+    "to": "sudowoodo",
+    "type": "levelMove",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "poliwhirl",
+    "to": "politoed",
+    "type": "trade",
+    "level": null,
+    "item": "kingsrock",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "hoppip",
+    "to": "skiploom",
+    "type": "level",
+    "level": 18,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "skiploom",
+    "to": "jumpluff",
+    "type": "level",
+    "level": 27,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "sunkern",
+    "to": "sunflora",
+    "type": "useItem",
+    "level": null,
+    "item": "sunstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "wooper",
+    "to": "quagsire",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "eevee",
+    "to": "espeon",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "during the day",
+    "gender": null
+  },
+  {
+    "from": "eevee",
+    "to": "umbreon",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "at night",
+    "gender": null
+  },
+  {
+    "from": "slowpoke",
+    "to": "slowking",
+    "type": "trade",
+    "level": null,
+    "item": "kingsrock",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "wynaut",
+    "to": "wobbuffet",
+    "type": "level",
+    "level": 15,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "pineco",
+    "to": "forretress",
+    "type": "level",
+    "level": 31,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "onix",
+    "to": "steelix",
+    "type": "trade",
+    "level": null,
+    "item": "metalcoat",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "snubbull",
+    "to": "granbull",
+    "type": "level",
+    "level": 23,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "scyther",
+    "to": "scizor",
+    "type": "trade",
+    "level": null,
+    "item": "metalcoat",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "teddiursa",
+    "to": "ursaring",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "slugma",
+    "to": "magcargo",
+    "type": "level",
+    "level": 38,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "swinub",
+    "to": "piloswine",
+    "type": "level",
+    "level": 33,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "remoraid",
+    "to": "octillery",
+    "type": "level",
+    "level": 25,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "mantyke",
+    "to": "mantine",
+    "type": "levelExtra",
+    "level": null,
+    "item": null,
+    "condition": "with a Remoraid in party",
+    "gender": null
+  },
+  {
+    "from": "houndour",
+    "to": "houndoom",
+    "type": "level",
+    "level": 24,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "seadra",
+    "to": "kingdra",
+    "type": "trade",
+    "level": null,
+    "item": "dragonscale",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "phanpy",
+    "to": "donphan",
+    "type": "level",
+    "level": 25,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "porygon",
+    "to": "porygon2",
+    "type": "trade",
+    "level": null,
+    "item": "upgrade",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "tyrogue",
+    "to": "hitmontop",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "with an Atk stat equal to its Def stat",
+    "gender": "M"
+  },
+  {
+    "from": "chansey",
+    "to": "blissey",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": "F"
+  },
+  {
+    "from": "larvitar",
+    "to": "pupitar",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "pupitar",
+    "to": "tyranitar",
+    "type": "level",
+    "level": 55,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "treecko",
+    "to": "grovyle",
+    "type": "level",
+    "level": 16,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "grovyle",
+    "to": "sceptile",
+    "type": "level",
+    "level": 36,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "torchic",
+    "to": "combusken",
+    "type": "level",
+    "level": 16,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "combusken",
+    "to": "blaziken",
+    "type": "level",
+    "level": 36,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "mudkip",
+    "to": "marshtomp",
+    "type": "level",
+    "level": 16,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "marshtomp",
+    "to": "swampert",
+    "type": "level",
+    "level": 36,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "poochyena",
+    "to": "mightyena",
+    "type": "level",
+    "level": 18,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "zigzagoon",
+    "to": "linoone",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "wurmple",
+    "to": "silcoon",
+    "type": "level",
+    "level": 7,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "silcoon",
+    "to": "beautifly",
+    "type": "level",
+    "level": 10,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "wurmple",
+    "to": "cascoon",
+    "type": "level",
+    "level": 7,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "cascoon",
+    "to": "dustox",
+    "type": "level",
+    "level": 10,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "lotad",
+    "to": "lombre",
+    "type": "level",
+    "level": 14,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "lombre",
+    "to": "ludicolo",
+    "type": "useItem",
+    "level": null,
+    "item": "waterstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "seedot",
+    "to": "nuzleaf",
+    "type": "level",
+    "level": 14,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "nuzleaf",
+    "to": "shiftry",
+    "type": "useItem",
+    "level": null,
+    "item": "leafstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "taillow",
+    "to": "swellow",
+    "type": "level",
+    "level": 22,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "wingull",
+    "to": "pelipper",
+    "type": "level",
+    "level": 25,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "ralts",
+    "to": "kirlia",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "kirlia",
+    "to": "gardevoir",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "surskit",
+    "to": "masquerain",
+    "type": "level",
+    "level": 22,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "shroomish",
+    "to": "breloom",
+    "type": "level",
+    "level": 23,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "slakoth",
+    "to": "vigoroth",
+    "type": "level",
+    "level": 18,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "vigoroth",
+    "to": "slaking",
+    "type": "level",
+    "level": 36,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "nincada",
+    "to": "ninjask",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "nincada",
+    "to": "shedinja",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "whismur",
+    "to": "loudred",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "loudred",
+    "to": "exploud",
+    "type": "level",
+    "level": 40,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "makuhita",
+    "to": "hariyama",
+    "type": "level",
+    "level": 24,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "skitty",
+    "to": "delcatty",
+    "type": "useItem",
+    "level": null,
+    "item": "moonstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "aron",
+    "to": "lairon",
+    "type": "level",
+    "level": 32,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "lairon",
+    "to": "aggron",
+    "type": "level",
+    "level": 42,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "meditite",
+    "to": "medicham",
+    "type": "level",
+    "level": 37,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "electrike",
+    "to": "manectric",
+    "type": "level",
+    "level": 26,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "budew",
+    "to": "roselia",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "during the day",
+    "gender": null
+  },
+  {
+    "from": "gulpin",
+    "to": "swalot",
+    "type": "level",
+    "level": 26,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "carvanha",
+    "to": "sharpedo",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "wailmer",
+    "to": "wailord",
+    "type": "level",
+    "level": 40,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "numel",
+    "to": "camerupt",
+    "type": "level",
+    "level": 33,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "spoink",
+    "to": "grumpig",
+    "type": "level",
+    "level": 32,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "trapinch",
+    "to": "vibrava",
+    "type": "level",
+    "level": 35,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "vibrava",
+    "to": "flygon",
+    "type": "level",
+    "level": 45,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "cacnea",
+    "to": "cacturne",
+    "type": "level",
+    "level": 32,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "swablu",
+    "to": "altaria",
+    "type": "level",
+    "level": 35,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "barboach",
+    "to": "whiscash",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "corphish",
+    "to": "crawdaunt",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "baltoy",
+    "to": "claydol",
+    "type": "level",
+    "level": 36,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "lileep",
+    "to": "cradily",
+    "type": "level",
+    "level": 40,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "anorith",
+    "to": "armaldo",
+    "type": "level",
+    "level": 40,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "feebas",
+    "to": "milotic",
+    "type": "levelExtra",
+    "level": null,
+    "item": "prismscale",
+    "condition": "with high Beauty",
+    "gender": null
+  },
+  {
+    "from": "shuppet",
+    "to": "banette",
+    "type": "level",
+    "level": 37,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "duskull",
+    "to": "dusclops",
+    "type": "level",
+    "level": 37,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "chingling",
+    "to": "chimecho",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "at night",
+    "gender": null
+  },
+  {
+    "from": "snorunt",
+    "to": "glalie",
+    "type": "level",
+    "level": 42,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "spheal",
+    "to": "sealeo",
+    "type": "level",
+    "level": 32,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "sealeo",
+    "to": "walrein",
+    "type": "level",
+    "level": 44,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "clamperl",
+    "to": "huntail",
+    "type": "trade",
+    "level": null,
+    "item": "deepseatooth",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "clamperl",
+    "to": "gorebyss",
+    "type": "trade",
+    "level": null,
+    "item": "deepseascale",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "bagon",
+    "to": "shelgon",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "shelgon",
+    "to": "salamence",
+    "type": "level",
+    "level": 50,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "beldum",
+    "to": "metang",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "metang",
+    "to": "metagross",
+    "type": "level",
+    "level": 45,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "turtwig",
+    "to": "grotle",
+    "type": "level",
+    "level": 18,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "grotle",
+    "to": "torterra",
+    "type": "level",
+    "level": 32,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "chimchar",
+    "to": "monferno",
+    "type": "level",
+    "level": 14,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "monferno",
+    "to": "infernape",
+    "type": "level",
+    "level": 36,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "piplup",
+    "to": "prinplup",
+    "type": "level",
+    "level": 16,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "prinplup",
+    "to": "empoleon",
+    "type": "level",
+    "level": 36,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "starly",
+    "to": "staravia",
+    "type": "level",
+    "level": 14,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "staravia",
+    "to": "staraptor",
+    "type": "level",
+    "level": 34,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "bidoof",
+    "to": "bibarel",
+    "type": "level",
+    "level": 15,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "kricketot",
+    "to": "kricketune",
+    "type": "level",
+    "level": 10,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "shinx",
+    "to": "luxio",
+    "type": "level",
+    "level": 15,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "luxio",
+    "to": "luxray",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "roselia",
+    "to": "roserade",
+    "type": "useItem",
+    "level": null,
+    "item": "shinystone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "cranidos",
+    "to": "rampardos",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "shieldon",
+    "to": "bastiodon",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "burmy",
+    "to": "wormadam",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": "F"
+  },
+  {
+    "from": "burmy",
+    "to": "wormadamsandy",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": "F"
+  },
+  {
+    "from": "burmy",
+    "to": "wormadamtrash",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": "F"
+  },
+  {
+    "from": "burmy",
+    "to": "mothim",
+    "type": "level",
+    "level": 20,
+    "item": null,
+    "condition": "",
+    "gender": "M"
+  },
+  {
+    "from": "combee",
+    "to": "vespiquen",
+    "type": "level",
+    "level": 21,
+    "item": null,
+    "condition": "",
+    "gender": "F"
+  },
+  {
+    "from": "buizel",
+    "to": "floatzel",
+    "type": "level",
+    "level": 26,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "cherubi",
+    "to": "cherrim",
+    "type": "level",
+    "level": 25,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "shellos",
+    "to": "gastrodon",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "shellos",
+    "to": "gastrodoneast",
+    "type": "level",
+    "level": 30,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "aipom",
+    "to": "ambipom",
+    "type": "levelMove",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "drifloon",
+    "to": "drifblim",
+    "type": "level",
+    "level": 28,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "buneary",
+    "to": "lopunny",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "misdreavus",
+    "to": "mismagius",
+    "type": "useItem",
+    "level": null,
+    "item": "duskstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "murkrow",
+    "to": "honchkrow",
+    "type": "useItem",
+    "level": null,
+    "item": "duskstone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "glameow",
+    "to": "purugly",
+    "type": "level",
+    "level": 38,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "stunky",
+    "to": "skuntank",
+    "type": "level",
+    "level": 34,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "bronzor",
+    "to": "bronzong",
+    "type": "level",
+    "level": 33,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "gible",
+    "to": "gabite",
+    "type": "level",
+    "level": 24,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "gabite",
+    "to": "garchomp",
+    "type": "level",
+    "level": 48,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "riolu",
+    "to": "lucario",
+    "type": "levelFriendship",
+    "level": null,
+    "item": null,
+    "condition": "during the day",
+    "gender": null
+  },
+  {
+    "from": "hippopotas",
+    "to": "hippowdon",
+    "type": "level",
+    "level": 34,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "skorupi",
+    "to": "drapion",
+    "type": "level",
+    "level": 40,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "croagunk",
+    "to": "toxicroak",
+    "type": "level",
+    "level": 37,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "finneon",
+    "to": "lumineon",
+    "type": "level",
+    "level": 31,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "snover",
+    "to": "abomasnow",
+    "type": "level",
+    "level": 40,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "sneasel",
+    "to": "weavile",
+    "type": "levelHold",
+    "level": null,
+    "item": "razorclaw",
+    "condition": "at night",
+    "gender": null
+  },
+  {
+    "from": "magneton",
+    "to": "magnezone",
+    "type": "levelExtra",
+    "level": null,
+    "item": "thunderstone",
+    "condition": "in a special magnetic field",
+    "gender": null
+  },
+  {
+    "from": "lickitung",
+    "to": "lickilicky",
+    "type": "levelMove",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "rhydon",
+    "to": "rhyperior",
+    "type": "trade",
+    "level": null,
+    "item": "protector",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "tangela",
+    "to": "tangrowth",
+    "type": "levelMove",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "electabuzz",
+    "to": "electivire",
+    "type": "trade",
+    "level": null,
+    "item": "electirizer",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "magmar",
+    "to": "magmortar",
+    "type": "trade",
+    "level": null,
+    "item": "magmarizer",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "togetic",
+    "to": "togekiss",
+    "type": "useItem",
+    "level": null,
+    "item": "shinystone",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "yanma",
+    "to": "yanmega",
+    "type": "levelMove",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "eevee",
+    "to": "leafeon",
+    "type": "levelExtra",
+    "level": null,
+    "item": "leafstone",
+    "condition": "near a Moss Rock",
+    "gender": null
+  },
+  {
+    "from": "eevee",
+    "to": "glaceon",
+    "type": "levelExtra",
+    "level": null,
+    "item": "icestone",
+    "condition": "near an Ice Rock",
+    "gender": null
+  },
+  {
+    "from": "gligar",
+    "to": "gliscor",
+    "type": "levelHold",
+    "level": null,
+    "item": "razorfang",
+    "condition": "at night",
+    "gender": null
+  },
+  {
+    "from": "piloswine",
+    "to": "mamoswine",
+    "type": "levelMove",
+    "level": null,
+    "item": null,
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "porygon2",
+    "to": "porygonz",
+    "type": "trade",
+    "level": null,
+    "item": "dubiousdisc",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "kirlia",
+    "to": "gallade",
+    "type": "useItem",
+    "level": null,
+    "item": "dawnstone",
+    "condition": "",
+    "gender": "M"
+  },
+  {
+    "from": "nosepass",
+    "to": "probopass",
+    "type": "levelExtra",
+    "level": null,
+    "item": null,
+    "condition": "near a special magnetic field",
+    "gender": null
+  },
+  {
+    "from": "dusclops",
+    "to": "dusknoir",
+    "type": "trade",
+    "level": null,
+    "item": "reapercloth",
+    "condition": "",
+    "gender": null
+  },
+  {
+    "from": "snorunt",
+    "to": "froslass",
+    "type": "useItem",
+    "level": null,
+    "item": "dawnstone",
+    "condition": "",
+    "gender": "F"
+  }
+]

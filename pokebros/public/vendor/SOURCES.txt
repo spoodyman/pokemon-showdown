@@ -1,0 +1,11 @@
+Pinned, locally served QR libraries. No CDN is contacted at runtime.
+
+Nayuki QR Code generator 1.8.0 (JavaScript ES6)
+https://github.com/nayuki/QR-Code-generator/releases/tag/v1.8.0
+https://github.com/nayuki/QR-Code-generator/releases/download/v1.8.0/qrcodegen-v1.8.0-es6.js
+MIT license, included in qrcodegen-1.8.0.js.
+
+jsQR 1.4.0
+https://github.com/cozmo/jsQR
+Distribution: https://cdn.jsdelivr.net/npm/jsqr@1.4.0/dist/jsQR.js
+Apache License 2.0, included in jsQR-LICENSE.txt.

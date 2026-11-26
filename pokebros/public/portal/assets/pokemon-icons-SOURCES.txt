@@ -1,0 +1,22 @@
+Pokébros Pokémon finder icons
+
+Sprite sheet: Pokémon Showdown / Smogon sprite contributors.
+Source: https://play.pokemonshowdown.com/sprites/pokemonicons-sheet.png
+Downloaded: 2026-11-25. Original dimensions: 480 x 4110; each cell is 40 x 30 pixels.
+Related sprite repository and credits: https://github.com/smogon/sprites
+Pokémon characters belong to Nintendo, Game Freak and The Pokémon Company.
+
+Pokébros repacks only its 493 supported base species and 37 alternate
+forms from Generations 1–4 into a 480 x 1350 atlas. The first cell is transparent. The local
+pokemon-icons.json maps all 530 supported IDs to their new atlas cells;
+it contains no later-generation Pokémon. It is independent of National Dex indices.
+
+The original alternate-form cell positions were extracted from the factual
+BattlePokemonIconIndexes table in the Pokémon Showdown client:
+https://github.com/smogon/pokemon-showdown-client/blob/master/play.pokemonshowdown.com/src/battle-dex-data.ts
+Client repository license: AGPL-3.0, https://github.com/smogon/pokemon-showdown-client/blob/master/LICENSE
+Only numeric name-to-cell mappings are included, not client executable code.
+
+Maintainer packaging script in the reference checkout:
+tools/export-pokebros-icons.ps1 -SpriteSheet /path/to/original/pokemonicons-sheet.png
+The script selects only the supported catalogue entries; it is not a runtime dependency.

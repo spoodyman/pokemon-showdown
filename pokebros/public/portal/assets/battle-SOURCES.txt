@@ -1,0 +1,79 @@
+Pokebros battle presentation assets
+
+Music: Pokemon Diamond/Pearl rival battle theme, as distributed by Pokemon Showdown.
+https://play.pokemonshowdown.com/audio/dpp-rival.mp3
+
+Victory music: "Victory! (Trainer Battle)", disc 1, track 21 of Nintendo DS
+Pokemon Diamond & Pearl Super Music Collection (2006, ZMCP-3242).
+Packaged 2026-11-26 from the soundtrack hosted by KHInsider / VGM Treasure Chest:
+https://downloads.khinsider.com/game-soundtracks/album/pokemon-diamond-and-pearl-super-music-collection
+https://jetta.vgmtreasurechest.com/soundtracks/pokemon-diamond-and-pearl-super-music-collection/qgkfvncz/1-21.%20Victory%21%20%28Trainer%20Battle%29.mp3
+Local file: battle/dpp-victory-trainer.mp3. This is the original Diamond/Pearl
+recording, not the Brilliant Diamond/Shining Pearl remake or a Showdown asset.
+Showdown's audio library does not include a victory theme.
+
+Pokemon cries: packaged 2026-11-26 from Pokemon Showdown's audio library.
+https://play.pokemonshowdown.com/audio/cries/
+494 MP3 files cover all 530 supported Generation 1-4 species/forms.
+pokemon-cries.json maps forms to the base species cry, except Shaymin-Sky,
+following the Generation 1-4 cases of Dex.getSpriteData in:
+https://github.com/smogon/pokemon-showdown-client/blob/master/play.pokemonshowdown.com/src/battle-dex.ts
+Cries play on summon and faint, as in PokemonSprite.animSummon/animFaint:
+https://github.com/smogon/pokemon-showdown-client/blob/master/play.pokemonshowdown.com/src/battle-animations.ts
+Showdown does not supply separate throw, move or item-use effects in its current
+audio library/animation code. Pokebros synthesizes its own short effects for
+throws, openings, moves by category/type, resisted/normal/super-effective impacts,
+ascending/descending stat changes, medicines and level rewards.
+These oscillator/filtered-noise cues in battle-audio.js are original Pokebros
+effects, not Showdown assets or recordings of the original games.
+The local audio controller is original Pokebros code; original game audio
+remains the property of Nintendo, Game Freak and The Pokemon Company.
+Regenerate cries: node tools/export-pokebros-cries.mjs
+
+Battlefield: Pokemon Showdown's Generation 4 battlefield.
+https://play.pokemonshowdown.com/fx/bg-gen4.png
+
+Animated front and rear sprites: Pokemon Showdown / Smogon sprite contributors.
+https://play.pokemonshowdown.com/sprites/gen5ani/
+https://play.pokemonshowdown.com/sprites/gen5ani-back/
+https://github.com/smogon/sprites
+Only species/forms supported by the Generation 1-4 Pokebros catalogue are packaged.
+Animation style is consistent with the existing party and Pokedex animations.
+
+Pokemon, characters, original game artwork and music belong to Nintendo,
+Game Freak and The Pokemon Company. These assets are not covered by the
+MIT license of the battle simulation engine.
+
+Assets are served locally. Regenerate rear sprites, music and background with:
+node tools/export-pokebros-battle-assets.mjs
+Front sprites: node tools/export-pokebros-idle.mjs
+
+The battle simulation is separately extracted from the reference Showdown
+source; see pokebros/vendor/battle-engine-LICENSE.txt. Pokebros uses its own
+responsive controls and markup, not the Showdown client application.
+
+Battle effects in battle/fx/ were packaged on 2026-11-25 from:
+https://play.pokemonshowdown.com/fx/
+pokeball, hitmarker, waterwisp, fireball, leaf1, electroball, iceball,
+shadowball, purplewisp, wisp, leftclaw and rightclaw (PNG).
+These selected effects are CC0 under the upstream BattleEffects notice:
+https://github.com/smogon/pokemon-showdown-client/blob/master/play.pokemonshowdown.com/src/battle-animations.ts
+Hitmarker artwork is credited upstream to Ridaz. The excluded, separately
+licensed icicle, lightning, bone and rock effects are not bundled here.
+
+The local battle-scene.js adapts the ballistic Pokeball summon, contact lunge,
+staggered water/fire projectiles and sound rings to Web Animations and responsive
+DOM coordinates. Reference: PokemonSprite.animSummon, BattleOtherAnims.contactattack
+and sound, and BattleMoveAnims (slam/tackle, scratch, watersport/watergun,
+flamethrower/ember and growl) in the CC0 animation definitions:
+https://github.com/smogon/pokemon-showdown-client/blob/master/play.pokemonshowdown.com/src/battle-animations-moves.ts
+Move categories and types provide shared effects for the other supported moves;
+this is not a copy of Showdown's entire per-move animation library.
+The server records exact HP and event order directly from the bundled simulator.
+
+Additional Generation 4 battle music packaged 2026-11-26 from the same Showdown library:
+https://play.pokemonshowdown.com/audio/dpp-trainer.mp3
+https://play.pokemonshowdown.com/audio/hgss-johto-trainer.mp3
+https://play.pokemonshowdown.com/audio/hgss-kanto-trainer.mp3
+The Battle page selects one of these or dpp-rival once per match.
+Admin Music assigns a fixed theme to each mission or chapter.

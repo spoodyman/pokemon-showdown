@@ -1,0 +1,16 @@
+{
+  "id": "/",
+  "name": "Pokébros",
+  "short_name": "Pokébros",
+  "description": "Your first partner. Your crew. Your Pokémon adventure.",
+  "lang": "en",
+  "start_url": "/party",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#10151e",
+  "theme_color": "#10151e",
+  "icons": [
+    { "src": "/portal/assets/app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/portal/assets/app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

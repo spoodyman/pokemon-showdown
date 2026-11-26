@@ -32,8 +32,12 @@
     "node": ">=22.18.0"
   },
   "scripts": {
-    "trainer-admin": "node build && node tools/trainer-admin.js",
-    "start": "node pokemon-showdown start",
+    "trainer-admin": "node pokebros/tools/admin.mjs",
+    "start": "node pokebros/tools/start.mjs",
+    "start:https": "node pokebros/tools/https.mjs",
+    "setup:https": "node pokebros/tools/install-cloudflared.mjs",
+    "start:showdown": "node pokemon-showdown start",
+    "test:pokebros": "npm --prefix pokebros test",
     "build": "node build",
     "build-npm": "node build && npx tsc --ignoreConfig sim/global-types.ts sim/index.ts --declaration --emitDeclarationOnly --declarationDir dist/ --target es2020 --strict --module commonjs --moduleResolution bundler --types node --lib es2020",
     "test-npm": "npx tsc --ignoreConfig sim/global-types.ts sim/index.ts --noEmit --target es2020 --strict --module commonjs --moduleResolution bundler --types node --lib es2020",

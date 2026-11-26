@@ -1,18 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-	<meta charset="utf-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="theme-color" content="#10151e">
-	<meta name="description" content="Your next chapter starts here. Welcome to the Pokémon Showdown trainer portal.">
-	<title>Pokémon Showdown | Trainer Portal</title>
-	<link rel="icon" href="/portal/assets/pokeball.svg" type="image/svg+xml">
-	<link rel="stylesheet" href="/portal/portal.css">
-	<script src="/portal/portal.js" defer></script>
-</head>
-<body>
-	<div class="atmosphere" aria-hidden="true"><div class="aurora"></div><div class="grid"></div><div class="embers"></div></div>
-	<div id="app"><div class="boot"><span class="pokeball-mark"></span><strong>POKÉMON SHOWDOWN</strong></div></div>
-	<noscript><p class="noscript">Please enable JavaScript to use the trainer portal.</p></noscript>
-</body>
-</html>
+<script>
+var host = document.location.hostname.replace(/-/g, '=').replace(/\./g, '-').replace(/:/g, '--').replace(/=/g, '---');
+var currentPort = document.location.port || (document.location.protocol === 'https:' ? '443' : '80');
+var defaultPort = document.location.protocol === 'https:' ? '443' : '8000';
+var suffix = (currentPort !== defaultPort ? '--' + currentPort : '');
+var protocol = 'https:';
+if (document.location.protocol !== 'https:' && host !== 'localhost') {
+	protocol = 'http:';
+	suffix += '.insecure';
+}
+document.location.replace(protocol + '//' + host + suffix + '.psim.us' + document.location.pathname);
+</script>
+<p>This is a <a href="http://www.pokemonshowdown.com">Pok&eacute;mon Showdown</a> server!</p>
+<noscript><p>You'll need to <a href="http://enable-javascript.com/en/">enable JavaScript</a> to play.</p></noscript>

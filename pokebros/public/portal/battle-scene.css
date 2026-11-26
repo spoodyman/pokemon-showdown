@@ -1,0 +1,40 @@
+.battle-arena{image-rendering:auto}
+.battle-figure{transform-origin:50% 75%;z-index:2;will-change:transform,opacity;filter:drop-shadow(0 8px 8px #0003)}
+.battle-figure .journey-pokemon{filter:none}.battle-figure.player{z-index:3}
+.battle-figure:has(.is-fainted){visibility:hidden}
+.battle-trainer{display:none;position:absolute;z-index:4;height:85%;width:34%;align-items:center;justify-content:flex-end;flex-direction:column;transform-origin:50% 80%;filter:drop-shadow(0 7px 9px #0005)}
+.battle-trainer.enemy{right:8%;top:0;height:71%}.battle-trainer.player{left:6%;bottom:-2%}
+.battle-trainer img{position:absolute;inset:0;width:100%;height:calc(100% - 20px);object-fit:contain;object-position:center bottom;image-rendering:pixelated;z-index:1}
+.battle-trainer>span:last-child{position:relative;z-index:2;background:#10202ee6;border:1px solid #ffffff25;border-radius:6px;color:#fff4d4;font:600 .875rem var(--heading);padding:3px 9px;max-width:100%;overflow-wrap:anywhere}
+.battle-trainer-fallback{display:grid;place-items:center;width:90%;height:85%;color:#171c32;background:linear-gradient(#e6d6a9,#50748f);border-radius:45% 45% 20% 20%;border:3px solid #24384c}
+.battle-trainer-fallback svg{width:75%;height:75%;stroke-width:1.3}.battle-trainer.has-artwork .battle-trainer-fallback{visibility:hidden}
+.battle-intro .battle-trainer{display:flex}.battle-intro .battle-figure,.battle-intro .battle-health{visibility:hidden}
+.battle-outro .battle-trainer.enemy{display:flex;height:55%}
+.battle-conversation .battle-moves,.battle-conversation .battle-tools,.battle-conversation .battle-switches,.battle-conversation .battle-log,.battle-conversation>.journey-note{display:none}
+.battle-chat{display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px;align-items:start;padding:6px 0}
+.battle-chat .mission-portrait{height:56px;width:56px;border-radius:10px}.battle-chat-copy>strong{font:600 1.2rem var(--heading);color:var(--gold)}
+.battle-chat-copy p{margin:8px 0 0;line-height:1.65}.battle-chat>.button{grid-column:2;justify-self:end;min-height:44px;padding:10px 17px;font-size:.8125rem}
+.battle-chat>.button:focus-visible{outline:2px solid var(--teal);outline-offset:3px}.battle-chat>.button svg{width:16px;height:16px}
+.battle-level-reward{display:flex;align-items:center;gap:14px;margin-top:14px;padding:10px 16px;border:1px solid #7bddd140;background:#7bddd10b;border-radius:10px;color:var(--teal)}
+.battle-level-reward>span:first-child{font-size:.8125rem}.battle-level-reward>strong{display:inline-block;font:600 2.8rem/1.2 var(--heading);min-width:1.5ch;text-align:center;font-variant-numeric:tabular-nums}
+.battle-level-gain{margin-left:auto;font:600 1.1rem var(--heading);background:#7bddd11a;padding:4px 9px;border-radius:6px}.battle-chat-copy .battle-reward-note{font-size:.75rem;color:var(--muted)}
+.battle-item-reward{display:flex;align-items:center;gap:10px;margin-top:10px;padding:9px 12px;border:1px solid var(--line);border-radius:8px}.battle-item-reward svg{height:20px;width:20px;color:var(--gold)}.battle-item-reward strong{margin-left:auto;color:var(--gold)}
+.battle-fx{position:absolute;z-index:6;pointer-events:none;object-fit:contain;image-rendering:pixelated;will-change:transform,opacity;filter:drop-shadow(0 0 8px #fff3)}
+.battle-item-fx{display:grid;place-items:center}
+.battle-ring{border:4px solid var(--effect-color);border-radius:50%;box-shadow:0 0 18px var(--effect-color),inset 0 0 12px var(--effect-color);image-rendering:auto}
+.battle-stat-effect{position:absolute;inset:8% 3%;z-index:7;pointer-events:none;color:var(--teal);--stat-glow:#7bddd155}
+.battle-stat-effect.stat-down{color:#c7a2f3;--stat-glow:#b88af155}
+.battle-stat-arrow{position:absolute;top:36%;font:700 clamp(28px,4vw,48px)/1 var(--heading);transform:translateX(-50%);text-shadow:0 0 12px var(--stat-glow),0 2px 4px #10151e}
+.battle-stat-label{position:absolute;bottom:4%;left:50%;transform:translateX(-50%);max-width:100%;padding:5px 9px;border:1px solid currentColor;border-radius:6px;background:#101b2af2;box-shadow:0 0 14px var(--stat-glow);font:600 .875rem/1.2 var(--heading);white-space:nowrap;text-align:center}
+.battle-health [data-battle-hp]{font-variant-numeric:tabular-nums}
+@media(max-width:600px){.battle-stat-label{padding:4px 6px;font-size:.75rem}}
+.rival-battle[aria-busy=true] .battle-moves{opacity:.65}.rival-battle[aria-busy=true] .battle-announcement{border-left:3px solid var(--gold)}
+@media(max-width:600px){.battle-trainer>span:last-child{font-size:.75rem;padding:2px 6px}.battle-trainer.enemy{right:8%;width:34%}.battle-trainer.player{left:4%;width:40%}.battle-top-tools{gap:6px}}
+@media(max-width:600px){.battle-chat{grid-template-columns:42px minmax(0,1fr);gap:10px}.battle-chat .mission-portrait{height:42px;width:42px}.battle-chat-copy>strong{font-size:1.05rem}.battle-chat-copy p{line-height:1.55}.battle-level-reward{gap:8px;padding:8px 10px}.battle-level-reward>strong{font-size:2.3rem}.battle-chat>.button{margin-top:2px}}
+@media(max-height:680px) and (max-width:600px){.journey-page:has(.battle-conversation)>.team-heading{display:none}.battle-conversation .battle-arena{height:140px}.battle-conversation .battle-figure .journey-pokemon{height:70px;width:70px}.battle-outro .battle-trainer.enemy{height:45%}.battle-chat{padding:0}.battle-chat-copy p{font-size:.75rem;line-height:1.45}.battle-chat>.button{padding:8px 12px}.battle-chat-copy .battle-reward-note{font-size:.6875rem}}
+@media(prefers-reduced-motion:reduce){.battle-figure{will-change:auto}.battle-fx{display:none}}
+
+.battle-coin-reward{display:flex;align-items:center;gap:10px;margin-top:10px;padding:8px 12px;border:1px solid #f2bd5844;border-radius:8px;color:var(--gold);background:#f2bd5808}.battle-coin-reward svg{height:24px;width:24px;flex:none}.battle-coin-reward strong{margin-left:auto;font:600 1.3rem var(--heading)}.battle-coin-reward small{display:block;font-size:.6875rem;color:var(--muted)}
+.battle-coin-loss{color:var(--red);border-color:#ff999e44;background:#ff999e08}
+@media(max-height:680px) and (max-width:600px){.rival-battle[data-battle-phase="loss"] .battle-arena{height:80px}.rival-battle[data-battle-phase="loss"] .battle-health.player{display:none}.rival-battle[data-battle-phase="loss"] .battle-trainer.enemy{height:85%}.rival-battle[data-battle-phase="loss"] .battle-figure .journey-pokemon{height:50px;width:50px}}
+@media(max-height:680px) and (max-width:600px){.rival-battle[data-battle-phase="rewards"] .battle-arena{height:100px}.rival-battle[data-battle-phase="rewards"] .battle-health.player{padding:5px}.rival-battle[data-battle-phase="rewards"] .battle-trainer.enemy{display:none}.rival-battle[data-battle-phase="rewards"] .battle-trainer.enemy>span:last-child{display:none}.rival-battle[data-battle-phase="rewards"] .battle-figure .journey-pokemon{height:50px;width:50px}.battle-coin-reward{margin-top:7px;padding:5px 10px}.battle-level-reward{margin-top:8px;padding:5px 10px}}

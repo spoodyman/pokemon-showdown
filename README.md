@@ -1,3 +1,34 @@
+# Pokébros
+
+The application lives in [`pokebros/`](pokebros/README.md) and runs independently of the Pokémon Showdown reference source in this repository. It includes the trainer welcome screen, admin home, Your bros and a Pokémon finder limited to Generations 1–4 (493 species).
+
+Trainers choose a mystery starter by scanning a printed QR card, then manage their
+party and Pokébox. Admins can print single-use or reusable starter cards and gift
+QR cards for every supported Pokémon. The mobile PWA supports saved collections
+and pending starter or gift scans offline.
+
+```sh
+npm start                 # HTTP app with live reload at localhost:8000
+npm run start:https       # HTTPS phone link with camera access and live reload
+npm run trainer-admin     # Create or recover a Pokébros administrator
+npm run test:pokebros     # Test the standalone application
+```
+
+Node.js 22.18 or newer is required. Pokébros needs no dependency installation or build. Its folder can be copied out and run on its own. See the [app guide](pokebros/README.md) for account migration, configuration and development.
+
+The app accepts network connections on port 8000 and prints its LAN URLs at
+startup. For phone or public WAN access, see the [network setup guide](pokebros/README.md#connect-from-a-phone-or-public-wan-ip).
+For the phone camera, use [HTTPS setup](pokebros/README.md#https-for-the-phone-camera).
+Both start commands reload saved app changes automatically. Set
+`POKEBROS_HOT_RELOAD=0` for normal offline/PWA caching. Ctrl+C stops the app and
+frees its port.
+
+## Pokémon Showdown reference
+
+The documentation below describes the original reference project. Showdown is not part of the Pokébros runtime. Reference-only commands such as `npm run build` and `npm test` still target Showdown; `npm run start:showdown` starts its original server explicitly.
+
+---
+
 Pokémon Showdown
 ========================================================================
 
